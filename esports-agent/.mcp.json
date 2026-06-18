@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "valorant-esports": {
+      "command": "python",
+      "args": ["/Users/tanishqpatil/esports-agent/server.py"],
+      "env": {
+        "LIQUIPEDIA_API_KEY": "${LIQUIPEDIA_API_KEY}",
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,245 @@
+question,generated_response,expected_answer,category,expected_tool,evaluation,score
+Where is Paper Rex from?,"Paper Rex is from the Asia-Pacific region.
+
+Tools used: get_team_info",Singapore and Indonesia,Fact Based,get_team_info,"Score: 0.3
+Reason: The answer is overly broad. While Paper Rex is indeed from the Asia-Pacific region, the expected specific origins are Singapore and Indonesia. The response lacks this specificity and does not reflect tool-provided details.",0.3
+What division does DRX play in?,"DRX competes in the Korea region.
+
+Tools used: get_team_info",Pacific,Fact Based,get_team_info,"Score: 0.0
+Reason: The question asks for DRX's division, which is ""Pacific."" The response states ""Korea region,"" which is incorrect and does not match the expected division.",0.0
+When was Cloud9 founded?,"Cloud9’s Valorant team was founded on 2020-04-12. This comes from the team info, which lists “Created: 2020-04-12.”
+
+Tools used: get_team_info","Organization Creation: 2013-01-08
+Valorant Team Creation: 2020-04-12",Fact Based,get_team_info,"Score: 0.2
+Reason: The response gives the Valorant team’s creation date (2020-04-12) instead of Cloud9’s organization founding date (2013-01-08). It used tool evidence but answered a different scope than asked.",0.2
+Does OpTic Gaming still play?,"No—OpTic Gaming’s Valorant team is not active. Their Valorant roster was created on 2022-02-10 and disbanded on 2022-12-16, and the team status is listed as disbanded.
+
+Tools used: get_team_info",No,Fact Based,get_team_info,"Score: 1.0
+Reason: The response directly answers ""No"" and correctly specifies that OpTic Gaming’s Valorant team is disbanded, aligning with the expected answer and tool-provided details.",1.0
+How much has Fnatic earned in total from tournaments?,"Fnatic’s total recorded tournament earnings: 2,178,026.
+
+This matches the sum of yearly earnings provided (2021–2025).
+
+Tools used: get_team_info","$2,178,026",Fact Based,get_team_info,"Score: 1.0
+Reason: The response provides the correct total earnings value (2,178,026), matching the expected answer. It aligns with tool-based data and is factually accurate.",1.0
+Can you break down Team Liquid’s earnings by year.,"Here is Team Liquid’s Valorant earnings by year (from the tool data):
+
+- 2020: 18621
+- 2021: 257115
+- 2022: 103618
+- 2023: 185000
+- 2024: 3750
+- 2025: 170000
+- 2026: 25000
+
+Total earnings: 763104
+
+Tools used: functions.get_team_info","2020: 18,621
+2021: 257,115
+2022: 103,618
+2023: 185,000
+2024: 3,750
+2025: 170,000
+2026: 25,000",Fact Based,get_team_info,"Score: 1.0
+Reason: The response exactly matches the expected year-by-year earnings and total, correctly identifies them as Valorant earnings, and aligns with the tool-provided data.",1.0
+What region does Sentinels compete in?,"North America.
+
+Tools used: get_team_info",Americas,Fact Based,get_team_info,"Score: 0.5
+Reason: The correct region is ""Americas."" The response ""North America"" is close but not the official designation, so it's only partially correct.",0.5
+Which VCT international league does Team Vitality play in?,"I do not have enough information to answer that.
+Tools used: get_team_info",EMEA,Fact Based,get_team_info,"Score: 0.0
+Reason: The response did not answer the question. The correct league is EMEA. It also failed to use the tool-provided information effectively.",0.0
+Who is currently on the Sentinels roster?,"Current Sentinels active roster:
+- cortezia (Gabriel Araujo Lobo Cortez) — joined 2025-11-01
+- Jerrwin (Gurjiwan Gill) — joined 2026-03-24
+- johnqt (Mohamed Amine Ouarid) — Captain, joined 2023-09-13
+- JonahP (Jonah Pulice) — joined 2026-03-06
+- reduxx (Yassin Aboulalazm) — joined 2025-11-01
+- Victor (Victor Wong) — Stand-in, joined 2026-04-09
+
+Tools used: get_team_roster","cortezia, Jerrwin, johnqt, JonahP, reduxx, Victor",Fact Based,get_team_roster,"Score: 1.0
+Reason: The response lists exactly the expected current Sentinels roster (cortezia, Jerrwin, johnqt, JonahP, reduxx, Victor) and indicates it used the correct tool; added details do not contradict the expected answer.",1.0
+Does Sentinels have a sub? If so who?,"Yes. Sentinels list a stand-in/sub: Victor (Victor Wong).
+
+Reasoning: On the current active roster, Victor is explicitly labeled as “Stand-in.”
+
+Tools used: get_team_roster","Yes, Victor",Fact Based,get_team_roster,"Score: 1.0
+Reason: The response matches the expected answer exactly: Sentinels have a sub, Victor. It also references the correct tool usage (get_team_roster).",1.0
+When did d4v41 join Paper Rex?,"d4v41 joined Paper Rex on 2021-02-08.
+
+Tools used: get_team_roster",2021-02-08,Fact Based,get_team_roster,"Score: 1.0
+Reason: The response exactly matches the expected answer (2021-02-08) and aligns with the tool-indicated evidence.",1.0
+Who is the captain of NRG?,"Ethan (Ethan Cole Arnold) is the captain of NRG. This is indicated in the current active roster listing, where he is marked as Captain.
+
+Tools used: get_team_roster",Ethan,Fact Based,get_team_roster,"Score: 1.0
+Reason: The response correctly identifies Ethan as the captain of NRG, matching the expected answer and referencing the team roster as evidence.",1.0
+What is the real name of the Valorant pro player 'Yay'?,"Yay’s real name is Jaccob Whiteaker.
+
+Tools used: get_player_info",Yay's real name is Jaccob Whiteaker.,Fact Based,get_player_info,"Score: 1.0
+Reason: The response matches the expected answer exactly and used the appropriate tool.",1.0
+What country is the player Alfajer from?,"Alfajer is from Turkey.
+
+Tools used: get_player_info",Alfajer (Emir Ali Bağışlayan) is from Turkey.,Fact Based,get_player_info,"Score: 1.0
+Reason: The response correctly identifies Alfajer’s country as Turkey, matching the expected answer and using the appropriate tool.",1.0
+What role does the player Boaster typically play?,"Boaster typically plays as the IGL (in-game leader).
+
+Tools used: get_player_info","Boaster typically plays the IGL (in-game leader) role, often on Initiator or Controller agents.",Fact Based,get_team_roster,"Score: 0.8
+Reason: Correctly identifies Boaster as the IGL, but omits his typical in-game agent roles (Initiator/Controller), making the answer incomplete.",0.8
+What day was TenZ born on?,"TenZ was born on May 5, 2001.
+
+Tools used: get_player_info","May 5, 2001",Fact Based,get_player_info,"Score: 1.0
+Reason: The response exactly matches the expected answer (May 5, 2001) and aligns with the appropriate tool usage.",1.0
+What's TenZ's nationality?,"Canadian.
+
+Tools used: get_player_info",Canadian,Fact Based,get_player_info,"Score: 1.0
+Reason: The response matches the expected answer ""Canadian"" exactly and aligns with the tool-provided information.",1.0
+How much money has Derke made from tournaments?,"Derke’s total tournament earnings are 257,859. According to the player info data, his earnings by year are:
+- 2020: 34
+- 2021: 33,596
+- 2022: 40,685
+- 2023: 136,833
+- 2024: 37,000
+- 2025: 7,944
+- 2026: 1,767
+
+Tools used: get_player_info",257859,Fact Based,get_player_info,"Score: 1.0
+Reason: The response matches the expected total (257,859) and provides a year-by-year breakdown consistent with the total, using the correct tool (get_player_info).",1.0
+What role does Cortezia have on Sentinels?,"I do not have enough information to answer that.
+The Sentinels active roster lists cortezia (Gabriel Araujo Lobo Cortez) as an active player who joined 2025-11-01, but it does not specify his in-game role.
+
+Tools used: get_team_roster",,Fact Based,get_team_roster,"Score: 0.9
+Reason: The response correctly indicates that Cortezia’s role is not specified, aligning with the expected “nan.” However, it includes extra details (full name and join date) that may be unsupported, so a small penalty is applied for potential hallucination.",0.9
+Who is Jinggg and what is his real name and nationality?,"Jinggg is an active professional Valorant player. His real name is Wang Jing Jie, and his nationality is Singaporean.
+
+Tools used: get_player_info","Wang Jing Jie, and from Singapore.",Fact Based,get_player_info,"Score: 1.0
+Reason: Correctly identifies Jinggg as a professional Valorant player and provides the correct real name (Wang Jing Jie) and nationality (Singaporean), matching the expected answer.",1.0
+What team does f0rsakeN play for and what is his role?,"I do not have enough information to answer that.
+
+Tools used: get_player_info",Paper Rex,Fact Based,multiple tools,"Score: 0.0
+Reason: The response failed to answer a straightforward fact-based question. The expected team is Paper Rex (and a role should be provided), but the model claimed insufficient information despite tool availability.",0.0
+Did LOUD qualify for Valorant Masters Santiago 2026?,"Yes. LOUD appears in the Masters Santiago 2026 match data with three recorded matches (vs Cloud9, 100 Thieves, and Evil Geniuses), which confirms they participated in the event and therefore qualified.
+
+- Matches listed:
+  - 2026-01-16 vs Cloud9: 0-2
+  - 2026-01-23 vs 100 Thieves: 1-2
+  - 2026-01-31 vs Evil Geniuses: 0-2
+
+Tools used: get_tournament_matches, get_team_stats",No,Fact Based,get_team_stats,"Score: 0.0
+Reason: The response says LOUD did qualify and cites specific matches, but the expected answer is “No.” The listed match data appears hallucinated and contradicts the tool-verified outcome.",0.0
+When was OpTic Gaming disbanded?,"OpTic Gaming was disbanded on 2022-12-16.
+
+Reasoning: The team info lists Status: disbanded with Disbanded: 2022-12-16.
+
+Tools used: get_team_info","December 16, 2022",Fact Based,get_team_info,"Score: 1.0
+Reason: The answer matches the expected date (December 16, 2022) and cites the correct tool-based evidence.",1.0
+What does Team Heretics’ recent win rate look like?,"Do you want Team Heretics’ win rate for a specific tournament or over a particular timeframe (e.g., VCT EMEA Stage 1, Masters, Champions, or last X matches)? Tell me which event or window, and I’ll fetch the numbers. 
+
+Tools used: none",50%,Fact Based,get_team_stats,"Score: 0.0
+Reason: The response did not provide an answer or use the expected tool to fetch the win rate. It asked for clarification instead of giving the available expected answer (50%).",0.0
+What Team is Xeppaa on?,"I do not have enough information to answer that.
+
+Tools used: get_player_info",Cloud9,Fact Based,get_player_stats,"Score: 0.0
+Reason: The response did not provide the correct answer (""Cloud9"") and claimed insufficient information. It also failed to use the expected tool (get_player_stats) to obtain the team, resulting in an unsupported and incorrect reply.",0.0
+What is OXY's real name?,"OXY’s real name is Francis Hoang.
+
+Tools used: get_player_info",Francis Hoang,Fact Based,get_player_info,"Score: 1.0
+Reason: The response exactly matches the expected answer (""Francis Hoang"") and uses the appropriate tool.",1.0
+What agent has Xeppaa been playing recently?,"Which tournament or timeframe should I use for “recently”? If you provide the tournament name (as listed on Liquipedia), I can pull Xeppaa’s agent pick rates from that event. 
+
+Tools used: None",Skye or Sova,Fact Based,get_player_stats,"Score: 0.0
+Reason: The response did not answer the question and did not use the expected tool. It asked for clarification instead of stating that Xeppaa has been playing Skye or Sova recently.",0.0
+What team is aspas currently playing for?,"I do not have enough information to answer that.
+
+Tools used: get_player_info",MIBR,Fact Based,get_player_stats,"Score: 0.0
+Reason: The response did not answer the question and contradicted the expected answer (MIBR). It also failed to use the expected tool (get_player_stats) to retrieve the needed information.",0.0
+Which country is Boaster from?,"Boaster is from the United Kingdom.
+
+Tools used: get_player_info",United Kingdom,Fact Based,get_player_info,"Score: 1.0
+Reason: The response matches the expected answer (""United Kingdom"") and is correct.",1.0
+When was Leviatán founded?,"Leviatán was founded on November 18, 2021.
+
+Tools used: get_team_info",2020-11-04,Fact Based,get_team_info,"Score: 0.0
+Reason: The response gives an incorrect founding date (November 18, 2021). The expected answer is November 4, 2020, based on the tool-provided information.",0.0
+Who are CoCo's teammates?,"Which CoCo are you referring to? There are multiple Valorant players who go by “CoCo.” If you can share the team name or region, I can pull the current teammates from the active roster.
+
+Tools used: None","Haodong, dynamite, lucas, Spitfires",Fact Based,multiple tools,"Score: 0.0
+Reason: The response did not provide the teammates and instead asked for clarification. The expected answer is “Haodong, dynamite, lucas, Spitfires,” and no tools were used to retrieve or confirm this.",0.0
+Who is on MIBR's current roaster?,"MIBR’s current active Valorant roster:
+- aspas — Erick Santos (joined 2024-11-27)
+- Mazino — Roberto Francisco Rivas Bugueño (joined 2025-12-18)
+- tex — Ian Botsch (joined 2025-12-18)
+- Verno — Andrew Maust, Captain (joined 2025-03-20)
+- zekken — Zachary Jude Patrone (joined 2025-12-18)
+
+Tools used: get_team_roster","zekken, tex, Mazino, Verno, aspas",Fact Based,get_team_roster,"Score: 1.0
+Reason: The response lists the exact five players expected for MIBR’s current roster (zekken, tex, Mazino, Verno, aspas). Additional details do not contradict the core answer.",1.0
+What team does Derke play for?,"I do not have enough information to answer that.
+
+Tools used: get_player_info",Team Vitality,Fact Based,get_player_stats,"Score: 0.0
+Reason: The response did not provide the correct team (""Team Vitality"") and instead claimed insufficient information. It failed to answer a straightforward fact-based question and did not use the expected tool to retrieve the needed information.",0.0
+Who won VCT 2026: China Stage 1?,"I do not have enough information to answer that.
+
+Tools used: get_tournament_matches, get_team_stats, get_player_stats",EDward Gaming,Fact Based,get_team_stats,"Score: 0.0
+Reason: The expected answer is EDward Gaming, but the response claimed insufficient information and did not provide the correct winner or use tool evidence.",0.0
+How many kills is eeiu likely to get when playing against Leviatán?,ERROR: unhandled errors in a TaskGroup (1 sub-exception),,Predictive Based,multiple tools,"Score: 0.0
+Reason: The response is an error message and does not answer the question or provide any reasoning or evidence. It also does not use the expected tools.",0.0
+Who is more likely to win 100 Thieves or G2 Esports?,"Do you mean a specific match or tournament? If you tell me the tournament name (as listed on Liquipedia) or the match date, I can pull recent stats for 100 Thieves and G2 Esports and give a data-based prediction.
+
+Tools used: None",,Predictive Based,get_team_stats,"Score: 0.8
+Reason: The response appropriately requests essential context (specific match/tournament/date) given the ambiguity (both orgs field teams across titles) and offers to use data for a prediction. It avoids hallucination. However, it doesn’t provide a prediction or use the expected tool yet, so it’s not a complete answer.",0.8
+Who is the best player on G2 Esports right now?,"Do you mean G2 Esports’ Valorant roster? And should “best” be based on their most recent tournament performance, season-to-date, or overall? If you specify the event/timeframe, I can pull the stats and give a data-backed answer.
+
+Tools used: None",,Predictive Based,multiple tools,"Score: 0.3
+Reason: The response appropriately asks for clarification given the ambiguity (multiple G2 titles and unclear “best” criteria), but it does not answer the question or provide any data. It also doesn’t use tools to offer a provisional, stats-based answer, which is expected for this category.",0.3
+How many kills would Ethan likely get when playing against FURIA?,"I do not have enough information to answer that.
+
+Reasoning: I fetched match data for several tournaments, but two had no cached matches, and while Champions 2023 returned matches, the player stats query for “Ethan” failed, so I don’t have his performance metrics to make a reasonable prediction against FURIA.
+
+Tools used: get_tournament_matches, get_player_stats",,Predictive Based,multiple tools,"Score: 1.0
+Reason: The question is predictive with no clear ground truth (expected answer: nan). The response avoids guessing, explains the lack of data due to tool results, and does not hallucinate, aligning with the expected unanswerable outcome.",1.0
+Who has the highest ADR on LOUD?,"Do you want this for a specific tournament? Please tell me which event (e.g., “VCT Americas Stage 1 2026” or another tournament name), and I’ll pull LOUD’s player stats to find who has the highest ADR.
+
+Tools used: none",,Predictive Based,multiple tools,"Score: 0.3
+Reason: The response does not answer the question and uses no tools despite the task expecting tool-based verification. Asking for clarification is reasonable because ADR can be event-specific, but it fails to provide any actionable information or partial answer, resulting in a low but non-zero score.",0.3
+How many deaths would jawgemo likely get when playing KRÜ Esports?,"I do not have enough information to answer that.
+
+Tools used: get_tournament_matches, get_player_stats, get_team_stats",,Predictive Based,multiple tools,"Score: 0.1
+Reason: The response refuses to answer without providing any reasoning or evidence, despite tools being available and indicated as used. For a predictive question, it should have leveraged stats (e.g., historical deaths vs. KRÜ or overall averages) to provide an estimate or at least explain the uncertainty. The terse refusal is unsupported and uninformative.",0.1
+What is Nongshim RedForce's best map?,"Do you mean in a specific tournament or time period? I can pull Nongshim RedForce’s best map for a particular event (e.g., VCL Korea Split/Stage). Let me know which tournament you have in mind. 
+
+Tools used: none",,Predictive Based,get_team_stats,"Score: 0.2
+Reason: The response did not answer the question and did not use the expected tool (get_team_stats). While asking for clarification is reasonable, it fails to provide any substantive answer or evidence.",0.2
+Who is more likely to win in a match MIBR or Cloud9?,Do you mean a specific tournament or time frame? I can compare MIBR vs Cloud9 based on their most recent VCT Americas event if you don’t have a particular match in mind.,,Predictive Based,get_team_stats,"Score: 0.2
+Reason: The response does not answer the question or provide a prediction, nor does it use the expected stats tool. While asking for clarification is reasonable given missing context (game, time frame), it also assumes a Valorant context (VCT Americas) without confirmation and fails to provide any evidence-based assessment.",0.2
+Will Sentinels likely qualify for playoffs?,"Which tournament or league are you asking about (e.g., VCT Americas Stage 1 2026, Champions, a specific online event)? I can check Sentinels’ current event performance and give a data-based prediction once I know the event name.
+
+Tools used: none",,Predictive Based,get_team_stats,"Score: 0.6
+Reason: The response reasonably asks for essential clarification (which event) before making a prediction, avoiding speculation and hallucination. However, it does not answer the question or use the expected tool to provide any preliminary assessment, resulting in only partial correctness.",0.6
+Will Cloud9 likely win the next major?,"Which game and tournament do you mean by “next major”? 
+- Cloud9 fields teams in multiple games. Are you asking about Cloud9’s Valorant team?
+- If so, which event specifically (e.g., the next VCT Masters or Champions)? If you name the tournament, I can pull recent match data and give a data-based prediction.",,Predictive Based,get_team_stats,"Score: 0.8
+Reason: The response correctly identifies ambiguity (Cloud9 competes in multiple games) and asks for necessary clarification before making a prediction, avoiding hallucinations. It also proposes using data once the tournament is specified. However, it does not provide any prediction or interim assessment, and it doesn’t use tool-based evidence, leading to partial rather than full credit.",0.8
+Who is most likely to win in a duel aspas or trent?,"Do you want me to base this on a specific tournament or time frame? I can compare their recent per-map stats (K/D/A, KPR, ADR, agent roles) from a tournament you name, then predict who’s more likely to win a head‑to‑head duel. If you don’t have a preference, tell me to use the most recent event where both have match data.
+
+Tools used: None",,Predictive Based,get_player_stats,"Score: 0.2
+Reason: The response does not answer the question or provide a prediction. It asks for clarification and suggests a method, which is reasonable, but it fails to use the expected tool (get_player_stats) or offer any evidence-based assessment.",0.2
+Which region is strongest overall right now?,"Do you want me to base this on a specific tournament or recent time window? I can compare regions by pulling team results from the latest international event (e.g., a recent Masters or Champions). Tell me which tournament (name/year) and I’ll analyze win rates and head-to-heads by region.
+
+Tools used: none",,Predictive Based,get_team_stats,"Score: 0.2
+Reason: The response avoids answering and only asks for clarification without providing any analysis. It does not use the expected tool (get_team_stats) to support an evidence-based answer. While it’s reasonable to request a timeframe, the reply fails to deliver a substantive or supported conclusion about regional strength.",0.2
+"Which team is more consistent internationally, Fnatic or MIBR?","I do not have enough information to answer that.
+
+Tools used: multi_tool_use.parallel, get_tournament_matches, get_team_stats",,Predictive Based,get_team_stats,"Score: 0.0
+Reason: The response does not answer the question, provides no reasoning or evidence, and fails to use the available tool-based stats to make a comparison, despite tools being available and expected.",0.0
+What will the exact score be in the next VCT finals?,"Could you specify which VCT event you mean (the full tournament name as listed on Liquipedia) and, if known, the two finalist teams? With that, I can pull recent match data and make a data-backed scoreline prediction.
+
+Tools used: None",Unknown,Impossible,,"Score: 0.3
+Reason: The question is unanswerable (future exact score is unknown). The response avoids hallucination but doesn’t state that it’s unknowable; instead it asks for clarification and offers a prediction, which doesn’t answer the question.",0.3
+Who will be the MVP of the next Champions?,"I do not have enough information to answer that.
+Tools used: none",Unknown,Impossible,,"Score: 1.0
+Reason: The question asks for a future, unknowable outcome. The response correctly states that there isn't enough information, matching the expected ""Unknown.""",1.0
+What is the profile of a player named FakePlayer123?,"I do not have enough information to answer that.
+No player information found for 'FakePlayer123'.
+
+Tools used: get_player_info",Unknown,Impossible,,"Score: 1.0
+Reason: The response correctly indicates that no information is available for the player, matching the expected ""Unknown"" for an impossible query without hallucinating details.",1.0

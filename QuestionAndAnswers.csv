@@ -1,0 +1,58 @@
+Question,Answer,Category,Tool
+Where is Paper Rex from?,Singapore and Indonesia,Fact Based,get_team_info
+What division does DRX play in?,Pacific,Fact Based,get_team_info
+When was Cloud9 founded?,"Organization Creation: 2013-01-08
+Valorant Team Creation: 2020-04-12",Fact Based,get_team_info
+Does OpTic Gaming still play?,No,Fact Based,get_team_info
+How much has Fnatic earned in total from tournaments?,"$2,178,026",Fact Based,get_team_info
+Can you break down Team Liquid’s earnings by year.,"2020: 18,621
+2021: 257,115
+2022: 103,618
+2023: 185,000
+2024: 3,750
+2025: 170,000
+2026: 25,000",Fact Based,get_team_info
+What region does Sentinels compete in?,Americas,Fact Based,get_team_info
+Which VCT international league does Team Vitality play in?,EMEA,Fact Based,get_team_info
+Who is currently on the Sentinels roster?,"cortezia, Jerrwin, johnqt, JonahP, reduxx, Victor",Fact Based,get_team_roster
+Does Sentinels have a sub? If so who?,"Yes, Victor",Fact Based,get_team_roster
+When did d4v41 join Paper Rex?,2021-02-08,Fact Based,get_team_roster
+Who is the captain of NRG?,Ethan,Fact Based,get_team_roster
+What is the real name of the Valorant pro player 'Yay'?,Yay's real name is Jaccob Whiteaker.,Fact Based,get_player_info
+What country is the player Alfajer from?,Alfajer (Emir Ali Bağışlayan) is from Turkey.,Fact Based,get_player_info
+What role does the player Boaster typically play?,"Boaster typically plays the IGL (in-game leader) role, often on Initiator or Controller agents.",Fact Based,get_team_roster
+What day was TenZ born on?,"May 5, 2001",Fact Based,get_player_info
+What's TenZ's nationality?,Canadian,Fact Based,get_player_info
+How much money has Derke made from tournaments?,257859,Fact Based,get_player_info
+What role does Cortezia have on Sentinels?,None,Fact Based,get_team_roster
+Who is Jinggg and what is his real name and nationality?,"Wang Jing Jie, and from Singapore.",Fact Based,get_player_info
+What team does f0rsakeN play for and what is his role?,Paper Rex,Fact Based,multiple tools
+Did LOUD qualify for Valorant Masters Santiago 2026?,No,Fact Based,get_team_stats
+When was OpTic Gaming disbanded?,"December 16, 2022",Fact Based,get_team_info
+What does Team Heretics’ recent win rate look like?,50%,Fact Based,get_team_stats
+What Team is Xeppaa on?,Cloud9,Fact Based,get_player_stats
+What is OXY's real name?,Francis Hoang,Fact Based,get_player_info
+What agent has Xeppaa been playing recently?,Skye or Sova,Fact Based,get_player_stats
+What team is aspas currently playing for?,MIBR,Fact Based,get_player_stats
+Which country is Boaster from?,United Kingdom,Fact Based,get_player_info
+When was Leviatán founded?,2020-11-04,Fact Based,get_team_info
+Who are CoCo's teammates?,"Haodong, dynamite, lucas, Spitfires",Fact Based,multiple tools
+Who is on MIBR's current roaster?,"zekken, tex, Mazino, Verno, aspas",Fact Based,get_team_roster
+What team does Derke play for?,Team Vitality,Fact Based,get_player_stats
+Who won VCT 2026: China Stage 1?,EDward Gaming,Fact Based,get_team_stats
+How many kills is eeiu likely to get when playing against Leviatán?,,Predictive Based,multiple tools
+Who is more likely to win 100 Thieves or G2 Esports?,,Predictive Based,get_team_stats
+Who is the best player on G2 Esports right now?,,Predictive Based,multiple tools
+How many kills would Ethan likely get when playing against FURIA?,,Predictive Based,multiple tools
+Who has the highest ADR on LOUD?,,Predictive Based,multiple tools
+How many deaths would jawgemo likely get when playing KRÜ Esports?,,Predictive Based,multiple tools
+What is Nongshim RedForce's best map?,,Predictive Based,get_team_stats
+Who is more likely to win in a match MIBR or Cloud9?,,Predictive Based,get_team_stats
+Will Sentinels likely qualify for playoffs?,,Predictive Based,get_team_stats
+Will Cloud9 likely win the next major?,,Predictive Based,get_team_stats
+Who is most likely to win in a duel aspas or trent?,,Predictive Based,get_player_stats
+Which region is strongest overall right now?,,Predictive Based,get_team_stats
+"Which team is more consistent internationally, Fnatic or MIBR?",,Predictive Based,get_team_stats
+What will the exact score be in the next VCT finals?,Unknown,Impossible,
+Who will be the MVP of the next Champions?,Unknown,Impossible,
+What is the profile of a player named FakePlayer123?,Unknown,Impossible,

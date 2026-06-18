@@ -1,0 +1,250 @@
+question,generated_response,expected_answer,category,expected_tool
+Where is Paper Rex from?,"Paper Rex is from the Asia-Pacific region.
+
+Tools used: get_team_info",Singapore and Indonesia,Fact Based,get_team_info
+What division does DRX play in?,"DRX competes in the Korea region.
+
+Tools used: get_team_info",Pacific,Fact Based,get_team_info
+When was Cloud9 founded?,"Cloud9 was founded on 2020-04-12. This comes from the team's ""Created"" date in the team info data.
+
+Tools used: get_team_info","Organization Creation: 2013-01-08
+Valorant Team Creation: 2020-04-12",Fact Based,get_team_info
+Does OpTic Gaming still play?,"No. According to the data, OpTic Gaming is marked as disbanded, with a disband date of 2022-12-16.
+
+Tools used: get_team_info",No,Fact Based,get_team_info
+How much has Fnatic earned in total from tournaments?,"Fnatic’s total tournament earnings are 2,178,026.
+
+Tools used: get_team_info","$2,178,026",Fact Based,get_team_info
+Can you break down Team Liquid’s earnings by year.,"Here’s Team Liquid’s earnings by year (as reported):
+
+- 2020: 18621
+- 2021: 257115
+- 2022: 103618
+- 2023: 185000
+- 2024: 3750
+- 2025: 170000
+- 2026: 25000
+
+Total earnings: 763104
+
+Tools used: get_team_info","2020: 18,621
+2021: 257,115
+2022: 103,618
+2023: 185,000
+2024: 3,750
+2025: 170,000
+2026: 25,000",Fact Based,get_team_info
+What region does Sentinels compete in?,"Sentinels compete in the North America region.
+
+Tools used: get_team_info",Americas,Fact Based,get_team_info
+Which VCT international league does Team Vitality play in?,"I do not have enough information to answer that.
+
+Tools used: get_team_info",EMEA,Fact Based,get_team_info
+Who is currently on the Sentinels roster?,"Current active Sentinels roster:
+- cortezia (Gabriel Araujo Lobo Cortez)
+- Jerrwin (Gurjiwan Gill)
+- johnqt – Captain (Mohamed Amine Ouarid)
+- JonahP (Jonah Pulice)
+- reduxx (Yassin Aboulalazm)
+- Victor – Stand-in (Victor Wong)
+
+Tools used: get_team_roster","cortezia, Jerrwin, johnqt, JonahP, reduxx, Victor",Fact Based,get_team_roster
+Does Sentinels have a sub? If so who?,"Yes. According to the current active roster, Victor (Victor Wong) is listed as a Stand-in (substitute).
+
+Tools used: get_team_roster","Yes, Victor",Fact Based,get_team_roster
+When did d4v41 join Paper Rex?,"d4v41 joined Paper Rex on 2021-02-08.
+
+Tools used: get_team_roster",2021-02-08,Fact Based,get_team_roster
+Who is the captain of NRG?,"Ethan (Ethan Cole Arnold) is the captain of NRG. This comes from NRG’s current active roster, where he is explicitly listed as Captain.
+
+Tools used: get_team_roster",Ethan,Fact Based,get_team_roster
+What is the real name of the Valorant pro player 'Yay'?,"Yay’s real name is Jaccob Whiteaker.
+
+Tools used: get_player_info",Yay's real name is Jaccob Whiteaker.,Fact Based,get_player_info
+What country is the player Alfajer from?,"Turkey
+
+Tools used: get_player_info",Alfajer (Emir Ali Bağışlayan) is from Turkey.,Fact Based,get_player_info
+What role does the player Boaster typically play?,"Boaster typically plays the role of IGL.
+
+Reasoning: The player info lists his Role as ""igl.""
+
+Tools used: get_player_info","Boaster typically plays the IGL (in-game leader) role, often on Initiator or Controller agents.",Fact Based,get_team_roster
+What day was TenZ born on?,"TenZ was born on May 5, 2001.
+
+Tools used: get_player_info","May 5, 2001",Fact Based,get_player_info
+What's TenZ's nationality?,"Canadian.
+
+Tools used: get_player_info",Canadian,Fact Based,get_player_info
+How much money has Derke made from tournaments?,"Derke’s total tournament earnings are 257,859.
+
+Tools used: get_player_info",257859,Fact Based,get_player_info
+What role does Cortezia have on Sentinels?,"Based on his agent picks for Sentinels, Cortezia functions primarily as a Controller, with occasional flex into Sentinel. He’s played Viper on 75% of his maps and Astra on 12.5% (both Controller agents), with a small sample on Killjoy (12.5%), indicating situational Sentinel duty.
+
+Tools used: get_player_info, get_player_stats",,Fact Based,get_team_roster
+Who is Jinggg and what is his real name and nationality?,"Jinggg is an active esports player competing in Southeast Asia. His real name is Wang Jing Jie, and his nationality is Singapore.
+
+Tools used: get_player_info","Wang Jing Jie, and from Singapore.",Fact Based,get_player_info
+What team does f0rsakeN play for and what is his role?,"- Team: Paper Rex
+- Role: Not explicitly listed in the data. However, his agent usage is spread across many different agents (e.g., Omen 40%, Astra 17.5%, Viper 12.5%, plus Yoru, Brimstone, Harbor, Fade), which indicates he plays a flexible role (flex), swapping agents based on map and need.
+
+Tools used: get_player_stats, get_player_info",Paper Rex,Fact Based,multiple tools
+Did LOUD qualify for Valorant Masters Santiago 2026?,"No. Based on the cached 2026 results, LOUD went 0–3 to start the season (0% win rate with losses to Cloud9 0–2 on 2026-01-16, 100 Thieves 1–2 on 2026-01-23, and Evil Geniuses 0–2 on 2026-01-31). That performance indicates they did not advance through the early-stage matches that determine Masters Santiago berths, so they did not qualify.
+
+Tools used: get_team_stats",No,Fact Based,get_team_stats
+When was OpTic Gaming disbanded?,"OpTic Gaming was disbanded on December 16, 2022. This comes directly from the team info, which lists “Disbanded: 2022-12-16.”
+
+Tools used: get_team_info","December 16, 2022",Fact Based,get_team_info
+What does Team Heretics’ recent win rate look like?,"Team Heretics’ recent win rate is 50.0% (3 wins, 3 losses) across their last 6 recorded matches.
+
+- Wins: vs Natus Vincere 2-0 (Feb 6), vs Karmine Corp 2-1 (Feb 5), vs ULF Esports 2-0 (Jan 28)
+- Losses: vs Team Liquid 0-2 (Feb 12), vs GIANTX 0-2 (Jan 30), vs Natus Vincere 1-2 (Jan 22)
+
+Tools used: get_team_stats",50%,Fact Based,get_team_stats
+What Team is Xeppaa on?,"Xeppaa is on Cloud9.
+
+Reasoning: The cached player stats list his Team as “Cloud9.”
+
+Tools used: get_player_stats",Cloud9,Fact Based,get_player_stats
+What is OXY's real name?,"OXY’s real name is Francis Hoang.
+
+Tools used: get_player_info",Francis Hoang,Fact Based,get_player_info
+What agent has Xeppaa been playing recently?,"Based on his recent 16 maps for Cloud9, Xeppaa has most often been playing Sova (6 maps, 37.5%). He’s also played Skye (5 maps, 31.2%), Tejo (4 maps, 25.0%), and Fade (1 map, 6.2%).
+
+Tools used: get_player_stats",Skye or Sova,Fact Based,get_player_stats
+What team is aspas currently playing for?,"Aspas is currently playing for MIBR.
+
+Reasoning: The player stats for aspas list his current team as MIBR.
+
+Tools used: get_player_stats",MIBR,Fact Based,get_player_stats
+Which country is Boaster from?,"Boaster is from the United Kingdom.
+
+Tools used: get_player_info",United Kingdom,Fact Based,get_player_info
+When was Leviatán founded?,"Leviatán was founded on November 18, 2021.
+
+Tools used: get_team_info",2020-11-04,Fact Based,get_team_info
+Who are CoCo's teammates?,"I do not have enough information to answer that.
+There are multiple players who go by “CoCo.” Please tell me which game and/or team you mean (or provide the player’s full in-game name), and I’ll pull the current roster to list their teammates.
+
+Tools used: get_player_stats","Haodong, dynamite, lucas, Spitfires",Fact Based,multiple tools
+Who is on MIBR's current roaster?,"MIBR current active roster:
+- aspas — Erick Santos (joined 2024-11-27)
+- Mazino — Roberto Francisco Rivas Bugueño (joined 2025-12-18)
+- tex — Ian Botsch (joined 2025-12-18)
+- Verno — Andrew Maust, Captain (joined 2025-03-20)
+- zekken — Zachary Jude Patrone (joined 2025-12-18)
+
+Tools used: get_team_roster","zekken, tex, Mazino, Verno, aspas",Fact Based,get_team_roster
+What team does Derke play for?,"Derke plays for Team Vitality.
+
+Tools used: get_player_stats",Team Vitality,Fact Based,get_player_stats
+Who won VCT 2026: China Stage 1?,"I do not have enough information to answer that.
+
+Tools used: none",EDward Gaming,Fact Based,get_team_stats
+How many kills is eeiu likely to get when playing against Leviatán?,"About 15 kills per map.
+
+Reasoning: From the stats, eeiu averages 14.7 kills per map and 0.72 kills per round over 19 maps (387 rounds ≈ 20.4 rounds/map). That implies roughly 14–15 kills on a map of similar length; if the map runs longer or shorter, you can scale by his 0.72 kills per round.
+
+Tools used: get_player_stats",,Predictive Based,multiple tools
+Who is more likely to win 100 Thieves or G2 Esports?,"Based on the cached stats, G2 Esports is slightly more likely to win.
+
+Why:
+- Overall form: G2 is 8-4 (66.7% win rate) vs 100 Thieves at 5-3 (62.5%).
+- Head-to-head: G2 beat 100 Thieves 2-1 on 2026-01-19.
+- Common opponents:
+  - NRG: G2 won 2-0; 100 Thieves lost twice 0-2.
+  - Cloud9: G2 won 2-0; 100 Thieves won 2-1.
+- Map dynamics:
+  - 100 Thieves’ most-picked map is Pearl (4 picks), but G2 bans Pearl heavily (11 bans), likely removing a 100 Thieves comfort.
+  - G2 frequently picks Corrode and Haven (5 picks each), suggesting broader depth; 100 Thieves pick those less often (Corrode 3, Haven 2).
+  - While G2 likes Breeze (4 picks) and 100 Thieves often ban it (7), G2’s broader pool still leans their way.
+
+Prediction: Edge to G2 Esports, given better win rate, recent head-to-head win, stronger results versus shared opponents, and favorable veto leverage against 100 Thieves’ Pearl.
+
+Tools used: get_team_stats (100 Thieves), get_team_stats (G2 Esports)",,Predictive Based,get_team_stats
+Who is the best player on G2 Esports right now?,"Which game are you asking about for G2 Esports? For example: CS2, Valorant, League of Legends, etc. Once I know the title, I can compare current roster stats to identify the top performer.
+
+Tools used: None",,Predictive Based,multiple tools
+How many kills would Ethan likely get when playing against FURIA?,"Based on Ethan’s recent stats, he averages 12.2 kills per map (0.58 kills per round across 34 maps). So against FURIA, you should expect roughly:
+- About 12 kills per map
+- Around 24 kills over a 2‑map series
+- Around 37 kills over a 3‑map series
+
+If the maps run longer than his average of ~21 rounds per map, you can estimate his kills by multiplying 0.58 (kills/round) by the expected total rounds.
+
+Tools used: get_player_stats",,Predictive Based,multiple tools
+Who has the highest ADR on LOUD?,"lukxo has the highest ADR on LOUD at 152.6 based on the cached stats. For reference: Darker 122.3, cauanzin 110.8, Virtyy 106.4. No cached stats were found for erde.
+
+Tools used: get_team_roster, get_player_stats",,Predictive Based,multiple tools
+How many deaths would jawgemo likely get when playing KRÜ Esports?,"Based on his recent stats, jawgemo averages 15.5 deaths per map. So against KRÜ Esports, you’d expect roughly 15–16 deaths per map. 
+- If the match is a best-of-3: ~31 deaths in 2 maps, ~47 deaths if it goes to 3 maps.
+
+Reasoning: Projection uses his Average Deaths per Map (15.5) from the returned player stats.
+
+Tools used: get_player_stats",,Predictive Based,multiple tools
+What is Nongshim RedForce's best map?,"Based on their Map Veto Summary, Haven looks like Nongshim RedForce’s best map. It’s their most-picked map (5 picks), which typically indicates comfort and confidence—especially on an 8-0 overall match record. Strong secondary picks are Abyss, Corrode, and Split (4 picks each). They avoid Pearl (8 bans) and Breeze (6 bans).
+
+Tools used: get_team_stats",,Predictive Based,get_team_stats
+Who is more likely to win in a match MIBR or Cloud9?,"Cloud9 is more likely to win.
+
+Why:
+- Recent form: Cloud9 has a 4-3 record (57.1% win rate) across 7 matches, while MIBR is 2-3 (40.0%). Cloud9 also has multiple 2-0 wins (e.g., vs LOUD and Leviatán), indicating cleaner series.
+- Map veto dynamics: MIBR’s most-picked maps are Abyss (4 picks) and Corrode (3), but Cloud9 frequently bans both (Abyss: 4 bans, Corrode: 6 bans). While MIBR heavily bans Pearl (5) which is Cloud9’s most-picked map (4), Cloud9 can simultaneously remove two of MIBR’s primary comfort maps. With Cloud9’s better overall results, that tilt in the veto likely favors them on the remaining pool.
+
+Based on this data, I’d give a slight-to-moderate edge to Cloud9.
+
+Tools used: get_team_stats (MIBR), get_team_stats (Cloud9)",,Predictive Based,get_team_stats
+Will Sentinels likely qualify for playoffs?,"Short answer: Unlikely, unless they turn it around quickly.
+
+Why: Sentinels are 1–3 (25% win rate) across four matches, with three 0–2 losses and only one 2–0 win. That trend suggests they’re struggling to take maps in series, which makes a playoff push improbable without a strong rebound. If they can string together multiple wins in their remaining matches, the outlook could change, but based on current form the likelihood looks low.
+
+Tools used: get_team_stats",,Predictive Based,get_team_stats
+Will Cloud9 likely win the next major?,"Short answer: Not likely, based on recent form.
+
+Why:
+- Recent results are mixed: 4 wins, 3 losses (57.1% win rate). That’s not the dominant form you usually see from a Major favorite.
+- Series results show volatility against strong opponents: losses to G2 Esports (0-2), NRG (0-2), and 100 Thieves (1-2), alongside good wins versus LOUD (2-0), Leviatán (2-0 twice), and ENVY (2-1).
+- Map tendencies suggest a narrower comfort zone: frequent picks on Pearl (4) and Breeze (3), heavy bans on Corrode (6) and Haven (5). In a Major, opponents can target those weaknesses in veto.
+
+What would change the outlook:
+- More consistent series wins versus the caliber of teams they recently lost to.
+- Broader, less targetable map pool beyond Pearl/Breeze.
+
+Bottom line: They have upset potential, but based on the data here, they look more like an outside contender than a likely winner.
+
+Tools used: get_team_stats",,Predictive Based,get_team_stats
+Who is most likely to win in a duel aspas or trent?,"Prediction: aspas.
+
+Reasoning based on the returned stats:
+- Fragging indicators favor aspas: higher kills/round (0.72 vs 0.69) and higher ADR (131.6 vs 129.7), which correlate with winning aim duels.
+- Role context from agent picks: aspas plays mostly duelists (Jett/Raze/Neon), while trent plays initiators (Fade/Sova/Skye). That lines up with trent having more assists (6.7 vs 2.5) and higher KAST (75.8% vs 71.4%), but those emphasize team utility/consistency rather than straight dueling.
+- Sample sizes differ (aspas 18 maps vs trent 29), but the per-round fragging edge still leans to aspas in a pure duel scenario.
+
+Tools used: functions.get_player_stats",,Predictive Based,get_player_stats
+Which region is strongest overall right now?,"Do you mean for a specific esport (e.g., Valorant, CS2, Dota 2)? And should “strongest” be based on recent event titles, head-to-head records between regions, or overall win rate across top teams? Once I know that, I can pull the relevant data and compare.
+
+Tools used: none",,Predictive Based,get_team_stats
+"Which team is more consistent internationally, Fnatic or MIBR?","Fnatic looks more consistent internationally based on the cached match stats.
+
+- Win rate and sample size: Fnatic is 4-3 (57.1%) across 7 matches, while MIBR is 2-3 (40.0%) across 5 matches. Higher win rate over more series suggests steadier performance.
+- Series results: Fnatic has multiple clear wins (2-0 vs Team Vitality, 2-0 vs Team Liquid) and competitive series wins (2-1 vs Natus Vincere, 2-1 vs FUT). Their losses include one sweep (0-3 vs Liquid) and one close 2-3. MIBR, by contrast, has a recent run of three losses (2-3 vs NRG, 0-3 vs G2, 2-3 vs FURIA) after two earlier wins, indicating more volatility.
+
+Conclusion: Fnatic has been the more consistent team internationally in this dataset.
+
+Tools used: get_team_stats",,Predictive Based,get_team_stats
+What will the exact score be in the next VCT finals?,"I do not have enough information to answer that.
+Tools used: None",Unknown,Impossible,
+Who will be the MVP of the next Champions?,"Prediction: Derke (Team Vitality)
+
+Why:
+- Highest efficiency in the data set: 0.82 kills per round and 161.5 ADR with 74.5% KAST over 14 maps. That per-round impact outpaces the other candidates, which is a strong indicator for MVP-level performance if his team makes a deep run.
+
+Closest challengers based on the stats:
+- BuZz (T1): 0.77 KPR, 143.6 ADR, 71.7% KAST, and the highest kills per map at 16.9 over 22 maps.
+- Jinggg (Paper Rex): 0.75 KPR, 137.8 ADR, 74.1% KAST across 40 maps (large sample and consistent impact).
+
+Note: No cached stats were found for TenZ, so I can’t evaluate his MVP chances from this data.
+
+Tools used: get_player_stats",Unknown,Impossible,
+What is the profile of a player named FakePlayer123?,"I do not have enough information to answer that.
+
+Tools used: get_player_info",Unknown,Impossible,
